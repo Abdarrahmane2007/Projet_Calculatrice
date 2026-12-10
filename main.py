@@ -1,3 +1,4 @@
+
 print("=== Calculatrice ===")
 print("1. Addition")
 print("2. Soustraction")
@@ -29,3 +30,6 @@ if choix in ("1", "2", "3", "4", "5"):
             print("Résultat :", a % b)
 else:
     print("Choix invalide.")
+
+
+
