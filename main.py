@@ -1,0 +1,1 @@
+print("Puissance:", a ** b)
