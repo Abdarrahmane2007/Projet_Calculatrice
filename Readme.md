@@ -17,4 +17,4 @@ Ouvrir un terminal dans le dossier du projet, puis exécuter :
 python main.py
 ```
 
-Choisir une opération et saisir les deux nombres demandés.
+Choisir une opération et saisir les deux nombres demandés.Mise a jour par Etudiant B
